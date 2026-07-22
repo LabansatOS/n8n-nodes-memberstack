@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-memberstack",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Productivity"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://developers.memberstack.com/admin-rest-api/quick-start"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://developers.memberstack.com/admin-rest-api"
+			}
+		]
+	}
+}

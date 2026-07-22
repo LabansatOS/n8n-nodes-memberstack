@@ -1,19 +1,26 @@
 {
-	"name": "n8n-nodes-<...>",
+	"name": "n8n-nodes-memberstack",
 	"version": "0.1.0",
-	"description": "",
+	"description": "n8n community node for the Memberstack Admin REST API",
 	"license": "MIT",
-	"homepage": "",
+	"homepage": "https://github.com/labansatos/n8n-nodes-memberstack#readme",
 	"keywords": [
-		"n8n-community-node-package"
+		"n8n-community-node-package",
+		"n8n",
+		"memberstack",
+		"membership",
+		"admin-api"
 	],
 	"author": {
-		"name": "",
-		"email": ""
+		"name": "Oscar L.",
+		"email": "oscar@digitalascent.mx"
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/<...>/n8n-nodes-<...>.git"
+		"url": "https://github.com/labansatos/n8n-nodes-memberstack.git"
+	},
+	"bugs": {
+		"url": "https://github.com/labansatos/n8n-nodes-memberstack/issues"
 	},
 	"scripts": {
 		"build": "n8n-node build",
@@ -31,17 +38,15 @@
 		"n8nNodesApiVersion": 1,
 		"strict": true,
 		"credentials": [
-			"dist/credentials/GithubIssuesApi.credentials.js",
-			"dist/credentials/GithubIssuesOAuth2Api.credentials.js"
+			"dist/credentials/MemberstackApi.credentials.js"
 		],
 		"nodes": [
-			"dist/nodes/GithubIssues/GithubIssues.node.js",
-			"dist/nodes/Example/Example.node.js"
+			"dist/nodes/Memberstack/Memberstack.node.js"
 		]
 	},
 	"devDependencies": {
 		"@n8n/node-cli": "*",
-		"eslint": "9.39.4",
+		"eslint": "9.29.0",
 		"prettier": "3.8.3",
 		"release-it": "20.2.0",
 		"typescript": "5.9.3"
